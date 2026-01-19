@@ -1,0 +1,25 @@
+[package]
+name = "anyfs-indexed"
+version = "0.0.1"
+edition = "2024"
+rust-version = "1.85"
+description = "Hybrid SQLite+blob backend for AnyFS - virtual paths with disk blob storage"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/DK26/anyfs-indexed"
+documentation = "https://docs.rs/anyfs-indexed"
+readme = "README.md"
+keywords = ["filesystem", "vfs", "hybrid", "virtual", "backend"]
+categories = ["filesystem", "database"]
+
+[features]
+default = []
+
+[dependencies]
+anyfs-backend = "0.1"
+rusqlite = { version = "0.32", features = ["bundled"] }
+sha2 = "0.10"
+thiserror = "2"
+
+[dev-dependencies]
+anyfs = "0.1"
+tempfile = "3"

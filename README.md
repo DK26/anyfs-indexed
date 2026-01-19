@@ -3,6 +3,8 @@
 Hybrid SQLite+blob backend for [AnyFS](https://github.com/DK26/anyfs) - virtual paths with efficient disk blob storage.
 
 > ⚠️ **Pre-release**: This crate is reserved for future development. Not yet functional.
+>
+> 📖 **Documentation**: See the [AnyFS Design Manual](https://dk26.github.io/anyfs-design-manual/) for full architecture and API documentation.
 
 ## Features
 
@@ -56,11 +58,12 @@ fs.write("/documents/report.pdf", &pdf_bytes)?;
 └─────────────────────────────────────┘
 ```
 
-## Design
+## Documentation
 
-See the [AnyFS Design Manual](https://dk26.github.io/anyfs-design-manual/) for architecture details:
-- [IndexedBackend Design](https://dk26.github.io/anyfs-design-manual/architecture/indexed-realfs-backend.html)
-- [Hybrid Backend Design](https://dk26.github.io/anyfs-design-manual/architecture/hybrid-backend-design.html)
+- **[AnyFS Design Manual](https://dk26.github.io/anyfs-design-manual/)** - Full architecture and API documentation
+- **[IndexedBackend Design](https://dk26.github.io/anyfs-design-manual/architecture/indexed-realfs-backend.html)** - Detailed design document
+- **[Hybrid Backend Design](https://dk26.github.io/anyfs-design-manual/architecture/hybrid-backend-design.html)** - Architecture overview
+- **[Backends Guide](https://dk26.github.io/anyfs-design-manual/guides/backends-guide.html)** - Backend implementation details
 
 ## License
 
